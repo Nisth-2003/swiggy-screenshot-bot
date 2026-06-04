@@ -1,5 +1,6 @@
 __pycache__/
 .venv/
+bot_venv/
 chrome_profile/
 screenshots/
 swiggy_screen_report.csv
