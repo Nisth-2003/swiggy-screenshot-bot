@@ -1,0 +1,10 @@
+playwright
+pandas
+openpyxl
+opencv-python
+numpy
+pyautogui
+pynput
+pillow
+pyperclip
+pytesseract

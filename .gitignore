@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+chrome_profile/
+screenshots/
+swiggy_screen_report.csv
+swiggy_screen_report.xlsx
+*.pyc
+~$*
