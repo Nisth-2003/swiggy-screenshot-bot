@@ -60,3 +60,4 @@ C:\Program Files\Tesseract-OCR\tesseract.exe
 ```
 
 The bot auto-detects that path. If you install somewhere else, set `TESSERACT_CMD` to the full path of `tesseract.exe`.
+# swiggy-screenshot-bot
